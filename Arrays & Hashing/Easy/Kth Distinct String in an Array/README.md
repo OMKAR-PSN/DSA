@@ -4,16 +4,11 @@
 |-------|-------|
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
-| **Language** | cpp |
+| **Language** | python3 |
 | **Solved On** | December 30, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/kth-distinct-string-in-an-array/) |
-| **Runtime** | 11 ms |
-| **Memory** | 19.8 MB |
-
-## Approach
-
-Approach: Two-pass hashing. Count string frequencies using unordered_map<string, int>, then iterate through arr again to collect strings with freq[s] == 1 in a vector and return v[k - 1] (if v.size() >= k).
-Complexity: Time O(N * L) | Space O(N * L) (where N is array length and L is max string length).
+| **Runtime** | 2 ms |
+| **Memory** | 19.7 MB |
 
 ## Problem Description
 
@@ -24,7 +19,7 @@ Complexity: Time O(N * L) | Space O(N * L) (where N is array length and L is max
 <p>Note that the strings are considered in the <strong>order in which they appear</strong> in the array.</p>
 
 <p>&nbsp;</p>
-<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">C++</button></span></span><strong class="example">Example 1:</strong></p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">Python3</button></span></span><strong class="example">Example 1:</strong></p>
 
 <pre><strong>Input:</strong> arr = ["d","b","c","b","c","a"], k = 2
 <strong>Output:</strong> "a"
