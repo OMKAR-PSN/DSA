@@ -4,16 +4,11 @@
 |-------|-------|
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
-| **Language** | cpp |
+| **Language** | python3 |
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/find-center-of-star-graph/) |
 | **Runtime** | 0 ms |
-| **Memory** | 99.1 MB |
-
-## Approach
-
-2nd Approach: In a valid star graph, the center node connects to every other node and therefore appears in every edge. Compare only the first two edges (edges[0] and edges[1]) and return the single node they share (first[0] if it matches second[0] or second[1], otherwise first[1]).
-Complexity: Time O(1) | Space O(1).
+| **Memory** | 43.7 MB |
 
 ## Problem Description
 
@@ -22,7 +17,7 @@ Complexity: Time O(1) | Space O(1).
 <p>You are given a 2D integer array <code>edges</code> where each <code>edges[i] = [u<sub>i</sub>, v<sub>i</sub>]</code> indicates that there is an edge between the nodes <code>u<sub>i</sub></code> and <code>v<sub>i</sub></code>. Return the center of the given star graph.</p>
 
 <p>&nbsp;</p>
-<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground" fdprocessedid="5t59m">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground" fdprocessedid="pce0b">C++</button></span></span><strong class="example">Example 1:</strong></p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground" fdprocessedid="5t59m">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground" fdprocessedid="pce0b">Python3</button></span></span><strong class="example">Example 1:</strong></p>
 <img alt="" src="https://assets.leetcode.com/uploads/2021/02/24/star_graph.png" style="width: 331px; height: 321px;">
 <pre><strong>Input:</strong> edges = [[1,2],[2,3],[4,2]]
 <strong>Output:</strong> 2
